@@ -1,0 +1,16 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+*.swp
+*.swo
+
+# Cursor 캐시 (룰 파일은 커밋, 캐시는 제외)
+.cursor/chat/
+.cursor/backups/
+
+# API keys
+.env
+*.key
